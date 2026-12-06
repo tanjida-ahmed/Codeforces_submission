@@ -1,0 +1,29 @@
+#include <stdio.h>
+int main()
+{
+    long long a, b, c;
+    scanf("%lld %lld %lld", &a, &b, &c);
+
+    long long numbers[] = {
+        a + b + c,
+        a * b * c,
+        a + b * c,
+        a * b + c,
+        (a + b) * c,
+        a * (b + c)
+    };
+
+    long long maximum = numbers[0];
+
+    for(int i = 1; i < 6; i++)
+    {
+        if(numbers[i] > maximum)
+        {
+            maximum = numbers[i];
+        }
+    }
+
+    printf("%lld\n", maximum);
+
+    return 0;
+}
