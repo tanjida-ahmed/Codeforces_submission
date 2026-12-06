@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    string s;
+    int temp;
+
+    cin >> s;
+
+    for(int i=0; i<s.length(); i++)
+    {
+        for(int j=0; j+2<s.length(); j+=2)
+        {
+            if(s[j]>s[j+2])
+            {
+                temp=s[j];
+                s[j]=s[j+2];
+                s[j+2]=temp;
+            }
+        }
+    }
+
+    cout << s;
+}
